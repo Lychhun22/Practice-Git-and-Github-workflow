@@ -6,3 +6,4 @@ A Python-based AI customer support application.
 - Customer conversations
 - Automated responses
 - AI integration
+- AI would be useful
