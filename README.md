@@ -7,3 +7,4 @@ A Python-based AI customer support application.
 - Automated responses
 - AI integration
 - AI would be useful
+- AI engineer is my goal
